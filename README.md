@@ -1,6 +1,6 @@
 # Game Buddies — Releases
 
-Installable APKs for **Game Buddies**, a free offline play suite for children aged **2-8**: 20 little games across six worlds, with no ads, no paywall and no in-app purchases.
+Installable APKs for **Game Buddies**, a free offline play suite for children aged **2-8**: 21 little games across six worlds, with no ads, no paywall and no in-app purchases.
 
 > **This repository contains release binaries and install notes only. No source code lives here.** The source is maintained in a private repository.
 
@@ -10,15 +10,15 @@ Installable APKs for **Game Buddies**, a free offline play suite for children ag
 - **All releases:** [github.com/DalePetzerDev/GameBuddies-Releases/releases](https://github.com/DalePetzerDev/GameBuddies-Releases/releases)
 - **Privacy policy:** [PRIVACY.md](PRIVACY.md)
 
-## Current build — v1.0.1
+## Current build — v1.1.0
 
 | | |
 | --- | --- |
-| File | `GameBuddies-1.0.1.apk` |
-| Size | 2.79 MB (2,920,812 bytes) |
-| SHA-256 | `AA5AAC45446FCDDAED2245A3B6D797A57B047D1A7C229E41C8A9584AB8E390C9` |
+| File | `GameBuddies-1.1.0.apk` |
+| Size | 2.90 MB (3,045,584 bytes) |
+| SHA-256 | `C467CB59FB4643F669AD9D0547FDABD39DD5987C5546649C17EDC94D8EE0CB63` |
 | Package | `com.dale.gamebuddies` |
-| Version | 1.0.1 (versionCode 2) |
+| Version | 1.1.0 (versionCode 3) |
 | Android | 6.0+ (minSdk 23, targetSdk 36) |
 | Build type | Release-signed, R8-optimized, no native libraries |
 | Signing certificate SHA-256 | `a6a6014f07b4fe61e7691cdcbf5cd6ec68e28442d918d8cf49369f7596291842` |
@@ -28,20 +28,20 @@ Installable APKs for **Game Buddies**, a free offline play suite for children ag
 **On a phone or tablet**
 
 1. Open the [latest release page](https://github.com/DalePetzerDev/GameBuddies-Releases/releases/latest) on your Android device.
-2. Download `GameBuddies-1.0.1.apk` (or the latest version offered).
+2. Download `GameBuddies-1.1.0.apk` (or the latest version offered).
 3. Allow installation from that source when Android asks, then open **Game Buddies**.
 4. Tap **Grown-ups: set up**, pass the parental gate, add a child and choose a play level. You can allow update notifications during setup.
 
 **With adb**
 
 ```powershell
-adb install -r GameBuddies-1.0.1.apk
+adb install -r GameBuddies-1.1.0.apk
 ```
 
 Verify the download:
 
 ```powershell
-Get-FileHash .\GameBuddies-1.0.1.apk -Algorithm SHA256
+Get-FileHash .\GameBuddies-1.1.0.apk -Algorithm SHA256
 ```
 
 The hash should match the SHA-256 above.
@@ -51,8 +51,8 @@ The hash should match the SHA-256 above.
 ## What's inside
 
 - **Three play levels in one app:** Tots 2-3 (big buttons, tap only, no reading), Preschool 4-5 (counting to 10, simple dragging) and Big Kids 6-8 (reading, play money, planning). Switch levels with one tap on the home screen; a grown-up can lock the pill.
-- **20 playable activities:**
-  - **Sparkle Studio:** Unicorn Dress-Up (pick a friend, hair, outfits and colours, glitter and face paint, Boutique with pretend Sun Coins, Stage and Lookbook) and Unicorn Care.
+- **21 playable activities** (Tots see 14, Preschool 21, Big Kids 18):
+  - **Sparkle Studio:** **Unicorn Dress-Up** — the flagship **Sparkle Studio** hub with seven interactive rooms: Friends, Hair Spa (9 hairstyles, 9 colours), Makeup (8 face paints), **Nail Art** (paint five nails with 8 colours and 4 finishes), Closet (outfits, hats, extras, colours and fabric patterns), Boutique with pretend Sun Coins, and Stage (poses, curtains and runway, Lookbook). A five-step Look Quest pays bonus Sun Coins and earns Style Star levels; 12 outfits, 8 hats, 8 extras, 6 scenes, 6 unicorns and 12 style friends in total. **Sparkle Merge** — a new 4×4 matching-merge game (Star → Ring → Crown → Gem → Unicorn) with gentle idle hints, no timers and 2–4 unicorns to make depending on play level. Plus **Unicorn Care**.
   - **Number Nook:** Snack Cafe, Counting Critters, Shape Bakery, Pattern Parade, Market Day.
   - **Letter Lagoon:** Sound Safari, Trace & Race, Story Builder.
   - **Curious Lab:** Sink or Float, Bridge Builder, Color Mix Lab.
@@ -60,6 +60,7 @@ The hash should match the SHA-256 above.
   - **Make & Move:** Color Splash, Beat Makers, Puzzle Pals, Memory Garden.
 - **Grown-ups area behind a parental gate:** up to four child profiles, play levels and optional band lock, optional daily time limit (off by default), voice/music/SFX volume, reduce-motion, plain-language progress, "Try this offline" ideas, privacy text, delete-all-data, and app updates.
 - **Offline play:** every game, sticker, song, sound effect and core voice prompt is bundled. No internet is needed to play, and there are no ads, analytics, accounts or purchases.
+- **New in v1.1.0:** Sparkle Studio (room hub, Look Quest + Style Star, Hair Spa, Makeup, Nail Art, Closet patterns, expanded catalogue), the new Sparkle Merge game, round-progress pips or a "Free play" label in every game's top bar, and softer dimmed overlays on the "You did it!" card, play-level chooser and rest screen. Existing profiles, coins, items and saved looks are kept on update.
 - **Inclusive by design:** girls and boys (and grown-up friends) can wear every outfit; skin tones, hair textures, a hijab, glasses, a hearing aid and a wheelchair are free, always-visible options, never shop items or random rewards.
 
 ## In-app updates + update notifications
