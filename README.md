@@ -10,15 +10,15 @@ Installable APKs for **Game Buddies**, a free offline play suite for children ag
 - **All releases:** [github.com/DalePetzerDev/GameBuddies-Releases/releases](https://github.com/DalePetzerDev/GameBuddies-Releases/releases)
 - **Privacy policy:** [PRIVACY.md](PRIVACY.md)
 
-## Current build — v1.1.0
+## Current build — v1.2.0
 
 | | |
 | --- | --- |
-| File | `GameBuddies-1.1.0.apk` |
-| Size | 2.90 MB (3,045,584 bytes) |
-| SHA-256 | `C467CB59FB4643F669AD9D0547FDABD39DD5987C5546649C17EDC94D8EE0CB63` |
+| File | `GameBuddies-1.2.0.apk` |
+| Size | 2.91 MB (3,046,690 bytes) |
+| SHA-256 | `54130D3592EC7216130337B1C8FBA79C707BFA596875BD99D133314C619F767C` |
 | Package | `com.dale.gamebuddies` |
-| Version | 1.1.0 (versionCode 3) |
+| Version | 1.2.0 (versionCode 4) |
 | Android | 6.0+ (minSdk 23, targetSdk 36) |
 | Build type | Release-signed, R8-optimized, no native libraries |
 | Signing certificate SHA-256 | `a6a6014f07b4fe61e7691cdcbf5cd6ec68e28442d918d8cf49369f7596291842` |
@@ -28,20 +28,20 @@ Installable APKs for **Game Buddies**, a free offline play suite for children ag
 **On a phone or tablet**
 
 1. Open the [latest release page](https://github.com/DalePetzerDev/GameBuddies-Releases/releases/latest) on your Android device.
-2. Download `GameBuddies-1.1.0.apk` (or the latest version offered).
+2. Download `GameBuddies-1.2.0.apk` (or the latest version offered).
 3. Allow installation from that source when Android asks, then open **Game Buddies**.
 4. Tap **Grown-ups: set up**, pass the parental gate, add a child and choose a play level. You can allow update notifications during setup.
 
 **With adb**
 
 ```powershell
-adb install -r GameBuddies-1.1.0.apk
+adb install -r GameBuddies-1.2.0.apk
 ```
 
 Verify the download:
 
 ```powershell
-Get-FileHash .\GameBuddies-1.1.0.apk -Algorithm SHA256
+Get-FileHash .\GameBuddies-1.2.0.apk -Algorithm SHA256
 ```
 
 The hash should match the SHA-256 above.
@@ -58,8 +58,9 @@ The hash should match the SHA-256 above.
   - **Curious Lab:** Sink or Float, Bridge Builder, Color Mix Lab.
   - **Cozy Corner:** Pet Clinic, Feelings Friends, Brush & Bedtime.
   - **Make & Move:** Color Splash, Beat Makers, Puzzle Pals, Memory Garden.
-- **Grown-ups area behind a parental gate:** up to four child profiles, play levels and optional band lock, optional daily time limit (off by default), voice/music/SFX volume, reduce-motion, plain-language progress, "Try this offline" ideas, privacy text, delete-all-data, and app updates.
+- **Grown-ups area with optional locks:** behind a hold-and-answer parental lock that is **on by default** and can be switched off in **Grown-ups → Locks** (the home button's padlock shows whether it is locked). Also up to four child profiles, a per-child optional **play-level pill lock** (off by default; when on, the home-screen age pill shows a padlock badge and tapping it asks for a grown-up), optional daily time limit (off by default), voice/music/SFX volume, reduce-motion, plain-language progress, "Try this offline" ideas, privacy text, delete-all-data, and app updates.
 - **Offline play:** every game, sticker, song, sound effect and core voice prompt is bundled. No internet is needed to play, and there are no ads, analytics, accounts or purchases.
+- **New in v1.2.0:** a **Locks** card in Grown-ups, directly under Players & play levels. The **Grown-ups lock** (hold 3 seconds + answer a simple sum) is now optional — on by default, switchable off for a parent's own device, with the home-screen padlock drawn open while it is off. The **play-level pill lock** is now easier to find: one clearly labelled switch per child with a plain-language status line, a Locked/Unlocked status on each player card, and a small padlock badge on the home-screen age pill when locked. Also fixed Grown-ups layout glitches so player names, sound labels and progress rows show properly, and the About card now says 21 little games.
 - **New in v1.1.0:** Sparkle Studio (room hub, Look Quest + Style Star, Hair Spa, Makeup, Nail Art, Closet patterns, expanded catalogue), the new Sparkle Merge game, round-progress pips or a "Free play" label in every game's top bar, and softer dimmed overlays on the "You did it!" card, play-level chooser and rest screen. Existing profiles, coins, items and saved looks are kept on update.
 - **Inclusive by design:** girls and boys (and grown-up friends) can wear every outfit; skin tones, hair textures, a hijab, glasses, a hearing aid and a wheelchair are free, always-visible options, never shop items or random rewards.
 
