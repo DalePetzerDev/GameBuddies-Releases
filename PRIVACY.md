@@ -30,7 +30,7 @@ You can see and erase this information in **Grown-ups → Privacy & data → Del
 
 The only network requests Game Buddies makes are to GitHub:
 
-1. **Update check.** About once an hour while the device is online, when you open the app, or when you tap **Check now**, the app requests the latest public release information from `api.github.com/repos/DalePetzerDev/GameBuddies-Releases/releases/latest`. No account information, player details or identifiers are sent by the app. As with any internet request, GitHub can see the connection's IP address and standard request information.
+1. **Update check.** About once an hour while the device is online (using Android's built-in JobScheduler), when you open the app, or when you tap **Check now**, the app requests the latest public release information from `api.github.com/repos/DalePetzerDev/GameBuddies-Releases/releases/latest`. No account information, player details or identifiers are sent by the app. As with any internet request, GitHub can see the connection's IP address and standard request information.
 2. **Update download.** If a newer version exists and a grown-up taps **Update**, the app downloads the APK from the public GitHub releases repository (`github.com` / GitHub's release-asset hosts). Before handing it to Android's installer, the app checks the SHA-256 digest supplied by GitHub, the package name, the signing certificate and the version code.
 
 The games themselves make **no network requests** and work fully offline. When the device is offline, update checks simply wait.
@@ -42,10 +42,10 @@ You can turn update notifications off in **Grown-ups → App updates**. The app 
 | Permission | Why it is used |
 |---|---|
 | `INTERNET` | Check GitHub for a newer release; download the update when a grown-up asks. |
-| `ACCESS_NETWORK_STATE` | Let Android's WorkManager run the background update check only when a network is available. |
+| `ACCESS_NETWORK_STATE` | Required by Android's JobScheduler for the network condition on the hourly update-check job. |
 | `POST_NOTIFICATIONS` | Optional: show one "update available" alert per release version. Requested only from the grown-ups area. |
+| `RECEIVE_BOOT_COMPLETED` | Lets Android restore the periodic update-check job after a reboot (platform JobScheduler, persisted job). |
 | `REQUEST_INSTALL_PACKAGES` | Hand a verified update APK to Android's package installer. Android still asks you to confirm every install. |
-| `WAKE_LOCK`, `RECEIVE_BOOT_COMPLETED`, `FOREGROUND_SERVICE` | Added by AndroidX WorkManager so the hourly update check can run briefly and be restored after a reboot. They are not used for anything else. |
 | `com.dale.gamebuddies.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION` | An app-internal AndroidX signature permission; it is not granted to other apps. |
 
 Game play itself needs no permissions. In particular, Game Buddies never requests location, camera, microphone, contacts, phone state, external storage or the advertising ID.
