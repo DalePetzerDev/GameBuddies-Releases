@@ -10,15 +10,15 @@ Installable APKs for **Game Buddies**, a free offline play suite for children ag
 - **All releases:** [github.com/DalePetzerDev/GameBuddies-Releases/releases](https://github.com/DalePetzerDev/GameBuddies-Releases/releases)
 - **Privacy policy:** [PRIVACY.md](PRIVACY.md)
 
-## Current build — v1.0.0
+## Current build — v1.0.1
 
 | | |
 | --- | --- |
-| File | `GameBuddies-1.0.0.apk` |
-| Size | 2.88 MB (3,017,709 bytes) |
-| SHA-256 | `C9891CFA03A7D722C52FEE8DDFABD761D8EBDEA4C6DEF8C8FCA78A6E9E3998D8` |
+| File | `GameBuddies-1.0.1.apk` |
+| Size | 2.79 MB (2,920,812 bytes) |
+| SHA-256 | `AA5AAC45446FCDDAED2245A3B6D797A57B047D1A7C229E41C8A9584AB8E390C9` |
 | Package | `com.dale.gamebuddies` |
-| Version | 1.0.0 (versionCode 1) |
+| Version | 1.0.1 (versionCode 2) |
 | Android | 6.0+ (minSdk 23, targetSdk 36) |
 | Build type | Release-signed, R8-optimized, no native libraries |
 | Signing certificate SHA-256 | `a6a6014f07b4fe61e7691cdcbf5cd6ec68e28442d918d8cf49369f7596291842` |
@@ -28,20 +28,20 @@ Installable APKs for **Game Buddies**, a free offline play suite for children ag
 **On a phone or tablet**
 
 1. Open the [latest release page](https://github.com/DalePetzerDev/GameBuddies-Releases/releases/latest) on your Android device.
-2. Download `GameBuddies-1.0.0.apk` (or the latest version offered).
+2. Download `GameBuddies-1.0.1.apk` (or the latest version offered).
 3. Allow installation from that source when Android asks, then open **Game Buddies**.
 4. Tap **Grown-ups: set up**, pass the parental gate, add a child and choose a play level. You can allow update notifications during setup.
 
 **With adb**
 
 ```powershell
-adb install -r GameBuddies-1.0.0.apk
+adb install -r GameBuddies-1.0.1.apk
 ```
 
 Verify the download:
 
 ```powershell
-Get-FileHash .\GameBuddies-1.0.0.apk -Algorithm SHA256
+Get-FileHash .\GameBuddies-1.0.1.apk -Algorithm SHA256
 ```
 
 The hash should match the SHA-256 above.
@@ -66,7 +66,7 @@ The hash should match the SHA-256 above.
 
 Game Buddies keeps itself up to date from this public repository:
 
-- **When it checks:** when the app opens (at most every 6 hours), from **Grown-ups → App updates → Check now**, and in the background about **once an hour while the device is online** through Android WorkManager. Background checks are skipped when offline.
+- **When it checks:** when the app opens (at most every 6 hours), from **Grown-ups → App updates → Check now**, and in the background about **once an hour while the device is online** through Android's built-in JobScheduler. Background checks are skipped when offline.
 - **Update notification:** when a newer release is found, the app posts **one alert per release version** on its "App updates" channel: *"Grown-ups: Game Buddies vX.Y.Z is available"*. It never alerts for the version already installed, never repeats the same version, and never sends marketing or child-facing notifications. Android may delay background work for battery optimisation (Doze); opening the app or tapping **Check now** checks straight away.
 - **Update now:** from the grown-ups area (or by tapping the notification and passing the parental gate), **Update to vX.Y.Z** downloads the APK from this repository, verifies GitHub's SHA-256 digest plus the package name, signing key and a higher version code, then hands it to Android's installer. Android asks you to confirm. Profiles, progress, Sun Coins, saved looks and settings are preserved.
 - **Notification permission:** Android 13+ asks for notification permission so the update alert can appear. If you decline, updates still work from the grown-ups area; you can enable alerts later in the app or in Android settings.
@@ -79,10 +79,10 @@ Game Buddies keeps itself up to date from this public repository:
 | Permission | Why |
 |---|---|
 | Internet | Check GitHub for a newer version and download the update you ask for. |
-| Network state | Let the hourly update check wait until a network is available. |
+| Network state | Required by JobScheduler for the network condition on the hourly update check. |
 | Notifications | Optional: the single "update available" alert per release. |
+| Receive boot completed | Lets Android restore the periodic update-check job after a reboot. |
 | Install unknown apps | Hand a downloaded, verified update to Android's installer. |
-| Wake lock, receive boot completed, foreground service | Added by AndroidX WorkManager so the hourly update check can run briefly and be restored after a reboot. |
 
 Game play requires no permissions. Game Buddies does not request location, camera, microphone, contacts, phone state or storage. See [PRIVACY.md](PRIVACY.md) for the full privacy policy.
 
@@ -95,5 +95,5 @@ Sticker artwork by [OpenMoji](https://openmoji.org) (CC BY-SA 4.0). Voice prompt
 - Android 6.0+ (API 23+), built and targeted for API 36. No native libraries; one APK works on 32- and 64-bit devices.
 - Update checks need an internet connection; game play does not.
 - On Android 6-7, some dynamic spoken phrases depend on an English TextToSpeech engine; bundled core prompts and all visual instructions still work offline.
-- Background update checks are periodic (about hourly when online), not instant server push. Android's battery optimisation can delay them; opening the app checks immediately (throttled to once every 6 hours unless you tap **Check now**).
+- Background update checks are periodic (about hourly when online, via Android's JobScheduler), not instant server push. Android's battery optimisation can delay them; opening the app checks immediately (throttled to once every 6 hours unless you tap **Check now**).
 - The in-app update install uses Android's package installer, which may show Play Protect warnings for any app installed outside Google Play. Confirm the SHA-256 of downloaded releases if in doubt.
