@@ -10,15 +10,15 @@ Installable APKs for **Game Buddies**, a free offline play suite for children ag
 - **All releases:** [github.com/DalePetzerDev/GameBuddies-Releases/releases](https://github.com/DalePetzerDev/GameBuddies-Releases/releases)
 - **Privacy policy:** [PRIVACY.md](PRIVACY.md)
 
-## Current build — v3.1.0
+## Current build — v3.2.0
 
 | | |
 | --- | --- |
-| File | `GameBuddies-3.1.0.apk` |
-| Size | 4.13 MB (4,333,867 bytes) |
-| SHA-256 | `59242A2B32DF1BF02EAFCD5458B0E7A2E74033F790C14741FC9CB8B2DB60C1FC` |
+| File | `GameBuddies-3.2.0.apk` |
+| Size | 4.27 MB (4,474,909 bytes) |
+| SHA-256 | `893F6BB19D8B2B7214562C78A47A8FDC1829B4582722F7CB4E20E210D2BDE03D` |
 | Package | `com.dale.gamebuddies` |
-| Version | 3.1.0 (versionCode 8) |
+| Version | 3.2.0 (versionCode 9) |
 | Android | 6.0+ (minSdk 23, targetSdk 36) |
 | Build type | Release-signed, R8-optimized, no native libraries |
 | Signing certificate SHA-256 | `a6a6014f07b4fe61e7691cdcbf5cd6ec68e28442d918d8cf49369f7596291842` |
@@ -28,20 +28,20 @@ Installable APKs for **Game Buddies**, a free offline play suite for children ag
 **On a phone or tablet**
 
 1. Open the [latest release page](https://github.com/DalePetzerDev/GameBuddies-Releases/releases/latest) on your Android device.
-2. Download `GameBuddies-3.1.0.apk` (or the latest version offered).
+2. Download `GameBuddies-3.2.0.apk` (or the latest version offered).
 3. Allow installation from that source when Android asks, then open **Game Buddies**.
 4. Tap **Grown-ups: set up**, pass the parental gate, add a child and choose a play level. You can allow update notifications during setup.
 
 **With adb**
 
 ```powershell
-adb install -r GameBuddies-3.1.0.apk
+adb install -r GameBuddies-3.2.0.apk
 ```
 
 Verify the download:
 
 ```powershell
-Get-FileHash .\GameBuddies-3.1.0.apk -Algorithm SHA256
+Get-FileHash .\GameBuddies-3.2.0.apk -Algorithm SHA256
 ```
 
 The hash should match the SHA-256 above.
@@ -61,7 +61,8 @@ The hash should match the SHA-256 above.
   - **Playroom (new in v3.0.0):** open-ended, no-rules digital toys with **up to six fingers at once**. **Busy Board** — a light switch and glowing bulb, a boop button that pops out surprise stickers, a 5×4 pop-it that flips itself over when every bubble is popped, a six-note rainbow xylophone, meshing gears that spin down with a clockwork tick, a plasma orb whose lightning follows your fingers, peek-a-boo curtains hiding a panda, and a springy doorstop that goes *boing*. **Marble Run** — press the jar for glass marbles, drag ramps, a bowl and a bumper peg out of the tray, move them around and twist their round handles to rotate them, then watch marbles roll, bounce and chime into the tray. No scores, no timers, no wrong way to play.
 - **Grown-ups area with optional locks:** behind a hold-and-answer parental lock that is **on by default** and can be switched off in **Grown-ups → Locks** (the home button's padlock shows whether it is locked). Also up to four child profiles, a per-child optional **play-level pill lock** (off by default; when on, the home-screen age pill shows a padlock badge and tapping it asks for a grown-up), optional daily time limit (off by default), voice/music/SFX volume, reduce-motion, plain-language progress, "Try this offline" ideas, privacy text, delete-all-data, and app updates.
 - **Offline play:** every game, sticker, song, sound effect and core voice prompt is bundled. No internet is needed to play, and there are no ads, analytics, accounts or purchases.
-- **New in v3.1.0 — real animal sounds + new Beat Makers:** Sound Safari's animals now make synthesised animal calls (a warm low moo, snuffly grunts, nasal quacks, barks, a rising meow, a wobbly bleat, a rumbling roar, a fluttering whinny, clucks and chirps) instead of a voice reading the word. Beat Makers is rebuilt as a free-play, multi-touch music room with four selectable instruments: a full **Drum Kit** (crash, hi-hat, ride, snare, two rack toms, floor tom and kick drum), **Hand Drums** (djembe, conga, bongos, tambourine, claves), an 8-bar **Xylophone** and six **Silly Synth** pads (boing, laser, bubble, twang, chime, drip) — with synthesised drums, ripples, wobbling cymbals and room for both hands.
+- **New in v3.2.0 — real animal recordings + background music steps aside:** Sound Safari's ten animal calls are now **real recordings of real animals** (cow moo, pig grunt, mallard quacks, dog barks, Siamese cat meow, sheep bleats, lion roar, horse whinny, hen clucks and bird chirps), taken from Wikimedia Commons recordings, cut to the clean call, faded and loudness-normalised to a consistent comfortable volume. The spoken confirmations are unchanged. And the background music now **auto-mutes completely** while a child plays anything that makes its own sound or music — **Beat Makers, Sound Safari, Busy Board and Marble Run** — coming back automatically on the home and world screens. Full recording credits and licences are in the Credits section below and in the app's Grown-ups → About card.
+- **New in v3.1.0 — Beat Makers music room + first wordless animal calls (calls replaced by real recordings in v3.2.0):** Sound Safari's animals stopped saying words; the computer-synthesised calls introduced here have been replaced by real recordings in v3.2.0. Beat Makers is a free-play, multi-touch music room with four selectable instruments: a full **Drum Kit** (crash, hi-hat, ride, snare, two rack toms, floor tom and kick drum), **Hand Drums** (djembe, conga, bongos, tambourine, claves), an 8-bar **Xylophone** and six **Silly Synth** pads (boing, laser, bubble, twang, chime, drip) — with synthesised drums, ripples, wobbling cymbals and room for both hands.
 - **New in v3.0.1 — voice prompt fix:** spoken instructions were cutting off mid-sentence (for example Puzzle Pals only said "Drag each…"). The recording trimmer was stopping at the first short pause in a sentence; it now trims only leading and trailing silence, and all 224 bundled voice clips were regenerated from a cleaned script. Puzzle Pals now says the whole "Drag each piece to its matching spot!", Busy Board reads its full welcome, and every clip was checked end-to-end. Nothing else changed.
 - **New in v3.0.0 — Playroom:** a seventh world with two calming, open-ended toys in the spirit of Montessori busy boards and marble runs, built for several fingers at once: **Busy Board** (eight tactile doodads with gentle sounds and animations) and **Marble Run** (drag-and-rotate wooden ramps, a bowl and a peg, press the jar for marbles, and watch real gravity-and-bounce play with soft chimes). Adds a gentle on-the-fly tone synthesiser for pitched chimes, gear ticks, marble bells and boings, and two new voice clips. Everything from earlier versions — the hands-on games, Sparkle Studio, optional Grown-ups locks — is unchanged.
 - **New in v2.0.0 - hands-on play:** every round of all 21 games now uses real finger actions instead of tapping answers. Drag objects onto glowing targets, scrub mud into foam with the soap, spray-rinse and towel-dry, roll dough and drag it through the oven, pour by holding the milk over the bowl, stir in circles, zip pyjamas, pull up the blanket, slide the lamp dimmer, drag tiles together to merge or match. Ghost-finger hints appear if a child pauses, wrong drops bounce back gently, and there are still no timers or "lose" screens. 55 voice prompts were added or re-recorded to match the new actions.
@@ -95,7 +96,24 @@ Game play requires no permissions. Game Buddies does not request location, camer
 
 ## Credits
 
-Sticker artwork by [OpenMoji](https://openmoji.org) (CC BY-SA 4.0). Voice prompts generated with Windows SAPI; dynamic phrases use the device's on-device English TextToSpeech voice. Music and sound effects are original synthesised tones. No third-party advertising, analytics or tracking libraries are included.
+Sticker artwork by [OpenMoji](https://openmoji.org) (CC BY-SA 4.0). Voice prompts generated with Windows SAPI; dynamic phrases use the device's on-device English TextToSpeech voice. Music and sound effects are original synthesised tones.
+
+**Animal calls (new in v3.2.0)** are real recordings from Wikimedia Commons, trimmed, faded and loudness-normalised for the app (not synthesised). Attribution and licence links:
+
+- **Cow** (`moo`) — "Single Cow Moo.ogg" by MichaeltheFox8621, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [source](https://commons.wikimedia.org/wiki/File:Single_Cow_Moo.ogg)
+- **Pig** (`oink`) — "Pig grunt - Erdie.ogg" by erdie, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), [source](https://commons.wikimedia.org/wiki/File:Pig_grunt_-_Erdie.ogg)
+- **Duck** (`quack`) — "Anas platyrhynchos - Mallard - XC62258.ogg" by Jonathon Jongsma (xeno-canto XC62258), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), [source](https://commons.wikimedia.org/wiki/File:Anas_platyrhynchos_-_Mallard_-_XC62258.ogg)
+- **Dog** (`woof`) — "Barking of a dog.ogg" by Amada44, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), [source](https://commons.wikimedia.org/wiki/File:Barking_of_a_dog.ogg)
+- **Cat** (`meow`) — "Meow of a Siamese cat - freemaster2.wav" by freemaster2, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), [source](https://commons.wikimedia.org/wiki/File:Meow_of_a_Siamese_cat_-_freemaster2.wav)
+- **Sheep** (`baa`) — "Sheep bleating.ogg" by earthcalling, [public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://commons.wikimedia.org/wiki/File:Sheep_bleating.ogg)
+- **Lion** (`roar`) — "Lion raring-sound1TamilNadu178.ogg" by த*உழவன், public domain (released by the author), [source](https://commons.wikimedia.org/wiki/File:Lion_raring-sound1TamilNadu178.ogg)
+- **Horse** (`neigh`) — "Wiehern.ogg" by Hü., [public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://commons.wikimedia.org/wiki/File:Wiehern.ogg)
+- **Chick** (`cluck`) — "Hen cluck.ogg" by Edo.pt2, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), [source](https://commons.wikimedia.org/wiki/File:Hen_cluck.ogg)
+- **Bird** (`tweet`) — "Bird chirp 2 (Gravity Sound).mp3" by Gravity Sound, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [source](https://commons.wikimedia.org/wiki/File:Bird_chirp_2_(Gravity_Sound).mp3)
+
+Changes: each recording was cut to the call, faded at the edges and loudness-normalised; the pig grunt is played twice for an "oink oink" and the sheep clip joins two bleats into a "baa baa". The CC BY-SA excerpts remain under their share-alike licences. No endorsement by the original recordists is implied. The same list is bundled inside the app as `assets/credits/ANIMAL_SOUNDS.txt`.
+
+No third-party advertising, analytics or tracking libraries are included.
 
 ## Requirements and limitations
 
