@@ -10,15 +10,15 @@ Installable APKs for **Game Buddies**, a free offline play suite for children ag
 - **All releases:** [github.com/DalePetzerDev/GameBuddies-Releases/releases](https://github.com/DalePetzerDev/GameBuddies-Releases/releases)
 - **Privacy policy:** [PRIVACY.md](PRIVACY.md)
 
-## Current build — v3.2.0
+## Current build — v3.2.1
 
 | | |
 | --- | --- |
-| File | `GameBuddies-3.2.0.apk` |
-| Size | 4.27 MB (4,474,909 bytes) |
-| SHA-256 | `893F6BB19D8B2B7214562C78A47A8FDC1829B4582722F7CB4E20E210D2BDE03D` |
+| File | `GameBuddies-3.2.1.apk` |
+| Size | 4.28 MB (4,484,658 bytes) |
+| SHA-256 | `B7E8BF3C15C9524B7EC9C9ED36E4AEF33B968816DF7950C29EE92AD01C96617D` |
 | Package | `com.dale.gamebuddies` |
-| Version | 3.2.0 (versionCode 9) |
+| Version | 3.2.1 (versionCode 10) |
 | Android | 6.0+ (minSdk 23, targetSdk 36) |
 | Build type | Release-signed, R8-optimized, no native libraries |
 | Signing certificate SHA-256 | `a6a6014f07b4fe61e7691cdcbf5cd6ec68e28442d918d8cf49369f7596291842` |
@@ -28,20 +28,20 @@ Installable APKs for **Game Buddies**, a free offline play suite for children ag
 **On a phone or tablet**
 
 1. Open the [latest release page](https://github.com/DalePetzerDev/GameBuddies-Releases/releases/latest) on your Android device.
-2. Download `GameBuddies-3.2.0.apk` (or the latest version offered).
+2. Download `GameBuddies-3.2.1.apk` (or the latest version offered).
 3. Allow installation from that source when Android asks, then open **Game Buddies**.
 4. Tap **Grown-ups: set up**, pass the parental gate, add a child and choose a play level. You can allow update notifications during setup.
 
 **With adb**
 
 ```powershell
-adb install -r GameBuddies-3.2.0.apk
+adb install -r GameBuddies-3.2.1.apk
 ```
 
 Verify the download:
 
 ```powershell
-Get-FileHash .\GameBuddies-3.2.0.apk -Algorithm SHA256
+Get-FileHash .\GameBuddies-3.2.1.apk -Algorithm SHA256
 ```
 
 The hash should match the SHA-256 above.
@@ -54,13 +54,14 @@ The hash should match the SHA-256 above.
 - **23 playable activities** (Tots see 16, Preschool 23, Big Kids 20):
   - **Sparkle Studio:** **Unicorn Dress-Up** — the flagship **Sparkle Studio** hub with seven interactive rooms: Friends, Hair Spa (9 hairstyles, 9 colours), Makeup (drag face paints and colours onto your friend), **Nail Art** (slide a finger across five nails with 8 colours and 4 finishes), Closet (drag outfits, hats and extras onto your friend, plus colours and fabric patterns), Boutique with pretend Sun Coins, and Stage (poses, curtains and runway, Lookbook). A five-step Look Quest pays bonus Sun Coins and earns Style Star levels; 12 outfits, 8 hats, 8 extras, 6 scenes, 6 unicorns and 12 style friends in total. **Sparkle Merge** — drag a sparkle onto its match on a 4×4 board (Star → Ring → Crown → Gem → Unicorn) with gentle idle hints, no timers and 2–4 unicorns to make depending on play level. **Unicorn Care** — a proper hands-on bath: grab the soap and scrub the mud into foam, spray the bubbles away with the bottle, rub dry with the towel; brush the mane and decorate it with flowers; drag snacks to the unicorn's mouth.
   - **Number Nook:** **Snack Cafe** (drag ingredients into the bowl, hold the milk over it to pour, stir in circles, drag the bowl to the customer), **Counting Critters** (drag each critter into the basket, then drag the right number tile), **Shape Bakery** (roll the dough flat, drag the matching cutter onto it, slide the oven door open, bake, drag the cookie to the plate), **Pattern Parade** (drag the next shape onto the parade float), **Market Day** (drag the item on your list into the trolley, drag coins into the till and the bank card onto the reader).
-  - **Letter Lagoon:** **Sound Safari** (drag the matching animal, picture or rhyme card to the target), **Trace & Race** (finger tracing from star to flag), **Story Builder** (drag character, place and event cards into Who? / Where? / What happens? frames).
+  - **Letter Lagoon:** **Sound Safari** (drag the matching animal, picture or rhyme card to the target — the animal rounds say what to do first, then play the real animal call; tap the sound box to hear the call again), **Trace & Race** (finger tracing from star to flag), **Story Builder** (drag character, place and event cards into Who? / Where? / What happens? frames).
   - **Curious Lab:** **Sink or Float** (drag objects into the water tank, with an optional Float/Sink prediction pad for older children), **Bridge Builder** (drag planks and blocks onto the bridge, then drag the bunny across), **Color Mix Lab** (drag paint tubes into the jar, stir in circles, drag the jar onto the picture).
   - **Cozy Corner:** **Pet Clinic** (drag the right tool to the pet: brush its fur, hold the stethoscope on its chest, rub a bandage around the paw, drop a snack at its mouth, hold the heart for a cuddle), **Feelings Friends** (drag the matching face to your friend, then drag a comfort gift), **Brush & Bedtime** (drag the right tool to your friend, rub the face or teeth, slide the pyjama zip up, turn the story page, pull the blanket up, slide the lamp down).
   - **Make & Move:** Color Splash (finger painting by dragging), **Beat Makers** (a multi-touch music room: switch between a full **drum kit**, hand drums, a rainbow xylophone and six silly synth pads — play with both hands, up to six fingers), Puzzle Pals (drag each piece to its spot), Memory Garden (drag one card onto another to find the pairs).
   - **Playroom (new in v3.0.0):** open-ended, no-rules digital toys with **up to six fingers at once**. **Busy Board** — a light switch and glowing bulb, a boop button that pops out surprise stickers, a 5×4 pop-it that flips itself over when every bubble is popped, a six-note rainbow xylophone, meshing gears that spin down with a clockwork tick, a plasma orb whose lightning follows your fingers, peek-a-boo curtains hiding a panda, and a springy doorstop that goes *boing*. **Marble Run** — press the jar for glass marbles, drag ramps, a bowl and a bumper peg out of the tray, move them around and twist their round handles to rotate them, then watch marbles roll, bounce and chime into the tray. No scores, no timers, no wrong way to play.
 - **Grown-ups area with optional locks:** behind a hold-and-answer parental lock that is **on by default** and can be switched off in **Grown-ups → Locks** (the home button's padlock shows whether it is locked). Also up to four child profiles, a per-child optional **play-level pill lock** (off by default; when on, the home-screen age pill shows a padlock badge and tapping it asks for a grown-up), optional daily time limit (off by default), voice/music/SFX volume, reduce-motion, plain-language progress, "Try this offline" ideas, privacy text, delete-all-data, and app updates.
 - **Offline play:** every game, sticker, song, sound effect and core voice prompt is bundled. No internet is needed to play, and there are no ads, analytics, accounts or purchases.
+- **New in v3.2.1 — Busy Board logo + Sound Safari speaks first:** **Busy Board** has its own logo now — a little control panel of knobs and switches — instead of borrowing the Beat Makers drum. In **Sound Safari**, the animal-sound rounds now tell the child what to do first ("Drag the animal to the sound box!") and play the real animal call the moment the instruction finishes; the speaker button repeats in the same order, and tapping the sound box still replays just the call.
 - **New in v3.2.0 — real animal recordings + background music steps aside:** Sound Safari's ten animal calls are now **real recordings of real animals** (cow moo, pig grunt, mallard quacks, dog barks, Siamese cat meow, sheep bleats, lion roar, horse whinny, hen clucks and bird chirps), taken from Wikimedia Commons recordings, cut to the clean call, faded and loudness-normalised to a consistent comfortable volume. The spoken confirmations are unchanged. And the background music now **auto-mutes completely** while a child plays anything that makes its own sound or music — **Beat Makers, Sound Safari, Busy Board and Marble Run** — coming back automatically on the home and world screens. Full recording credits and licences are in the Credits section below and in the app's Grown-ups → About card.
 - **New in v3.1.0 — Beat Makers music room + first wordless animal calls (calls replaced by real recordings in v3.2.0):** Sound Safari's animals stopped saying words; the computer-synthesised calls introduced here have been replaced by real recordings in v3.2.0. Beat Makers is a free-play, multi-touch music room with four selectable instruments: a full **Drum Kit** (crash, hi-hat, ride, snare, two rack toms, floor tom and kick drum), **Hand Drums** (djembe, conga, bongos, tambourine, claves), an 8-bar **Xylophone** and six **Silly Synth** pads (boing, laser, bubble, twang, chime, drip) — with synthesised drums, ripples, wobbling cymbals and room for both hands.
 - **New in v3.0.1 — voice prompt fix:** spoken instructions were cutting off mid-sentence (for example Puzzle Pals only said "Drag each…"). The recording trimmer was stopping at the first short pause in a sentence; it now trims only leading and trailing silence, and all 224 bundled voice clips were regenerated from a cleaned script. Puzzle Pals now says the whole "Drag each piece to its matching spot!", Busy Board reads its full welcome, and every clip was checked end-to-end. Nothing else changed.
