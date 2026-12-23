@@ -10,15 +10,15 @@ Installable APKs for **Game Buddies**, a free offline play suite for children ag
 - **All releases:** [github.com/DalePetzerDev/GameBuddies-Releases/releases](https://github.com/DalePetzerDev/GameBuddies-Releases/releases)
 - **Privacy policy:** [PRIVACY.md](PRIVACY.md)
 
-## Current build — v3.0.1
+## Current build — v3.1.0
 
 | | |
 | --- | --- |
-| File | `GameBuddies-3.0.1.apk` |
-| Size | 4.11 MB (4,311,435 bytes) |
-| SHA-256 | `CB00A35C92A5378189F088B36321CECF57A3689347A0DCDCBB7FCA56A13BF32F` |
+| File | `GameBuddies-3.1.0.apk` |
+| Size | 4.13 MB (4,333,867 bytes) |
+| SHA-256 | `59242A2B32DF1BF02EAFCD5458B0E7A2E74033F790C14741FC9CB8B2DB60C1FC` |
 | Package | `com.dale.gamebuddies` |
-| Version | 3.0.1 (versionCode 7) |
+| Version | 3.1.0 (versionCode 8) |
 | Android | 6.0+ (minSdk 23, targetSdk 36) |
 | Build type | Release-signed, R8-optimized, no native libraries |
 | Signing certificate SHA-256 | `a6a6014f07b4fe61e7691cdcbf5cd6ec68e28442d918d8cf49369f7596291842` |
@@ -28,20 +28,20 @@ Installable APKs for **Game Buddies**, a free offline play suite for children ag
 **On a phone or tablet**
 
 1. Open the [latest release page](https://github.com/DalePetzerDev/GameBuddies-Releases/releases/latest) on your Android device.
-2. Download `GameBuddies-3.0.1.apk` (or the latest version offered).
+2. Download `GameBuddies-3.1.0.apk` (or the latest version offered).
 3. Allow installation from that source when Android asks, then open **Game Buddies**.
 4. Tap **Grown-ups: set up**, pass the parental gate, add a child and choose a play level. You can allow update notifications during setup.
 
 **With adb**
 
 ```powershell
-adb install -r GameBuddies-3.0.1.apk
+adb install -r GameBuddies-3.1.0.apk
 ```
 
 Verify the download:
 
 ```powershell
-Get-FileHash .\GameBuddies-3.0.1.apk -Algorithm SHA256
+Get-FileHash .\GameBuddies-3.1.0.apk -Algorithm SHA256
 ```
 
 The hash should match the SHA-256 above.
@@ -57,10 +57,11 @@ The hash should match the SHA-256 above.
   - **Letter Lagoon:** **Sound Safari** (drag the matching animal, picture or rhyme card to the target), **Trace & Race** (finger tracing from star to flag), **Story Builder** (drag character, place and event cards into Who? / Where? / What happens? frames).
   - **Curious Lab:** **Sink or Float** (drag objects into the water tank, with an optional Float/Sink prediction pad for older children), **Bridge Builder** (drag planks and blocks onto the bridge, then drag the bunny across), **Color Mix Lab** (drag paint tubes into the jar, stir in circles, drag the jar onto the picture).
   - **Cozy Corner:** **Pet Clinic** (drag the right tool to the pet: brush its fur, hold the stethoscope on its chest, rub a bandage around the paw, drop a snack at its mouth, hold the heart for a cuddle), **Feelings Friends** (drag the matching face to your friend, then drag a comfort gift), **Brush & Bedtime** (drag the right tool to your friend, rub the face or teeth, slide the pyjama zip up, turn the story page, pull the blanket up, slide the lamp down).
-  - **Make & Move:** Color Splash (finger painting by dragging), Beat Makers (slide the mallet across pads or tap), Puzzle Pals (drag each piece to its spot), Memory Garden (drag one card onto another to find the pairs).
+  - **Make & Move:** Color Splash (finger painting by dragging), **Beat Makers** (a multi-touch music room: switch between a full **drum kit**, hand drums, a rainbow xylophone and six silly synth pads — play with both hands, up to six fingers), Puzzle Pals (drag each piece to its spot), Memory Garden (drag one card onto another to find the pairs).
   - **Playroom (new in v3.0.0):** open-ended, no-rules digital toys with **up to six fingers at once**. **Busy Board** — a light switch and glowing bulb, a boop button that pops out surprise stickers, a 5×4 pop-it that flips itself over when every bubble is popped, a six-note rainbow xylophone, meshing gears that spin down with a clockwork tick, a plasma orb whose lightning follows your fingers, peek-a-boo curtains hiding a panda, and a springy doorstop that goes *boing*. **Marble Run** — press the jar for glass marbles, drag ramps, a bowl and a bumper peg out of the tray, move them around and twist their round handles to rotate them, then watch marbles roll, bounce and chime into the tray. No scores, no timers, no wrong way to play.
 - **Grown-ups area with optional locks:** behind a hold-and-answer parental lock that is **on by default** and can be switched off in **Grown-ups → Locks** (the home button's padlock shows whether it is locked). Also up to four child profiles, a per-child optional **play-level pill lock** (off by default; when on, the home-screen age pill shows a padlock badge and tapping it asks for a grown-up), optional daily time limit (off by default), voice/music/SFX volume, reduce-motion, plain-language progress, "Try this offline" ideas, privacy text, delete-all-data, and app updates.
 - **Offline play:** every game, sticker, song, sound effect and core voice prompt is bundled. No internet is needed to play, and there are no ads, analytics, accounts or purchases.
+- **New in v3.1.0 — real animal sounds + new Beat Makers:** Sound Safari's animals now make synthesised animal calls (a warm low moo, snuffly grunts, nasal quacks, barks, a rising meow, a wobbly bleat, a rumbling roar, a fluttering whinny, clucks and chirps) instead of a voice reading the word. Beat Makers is rebuilt as a free-play, multi-touch music room with four selectable instruments: a full **Drum Kit** (crash, hi-hat, ride, snare, two rack toms, floor tom and kick drum), **Hand Drums** (djembe, conga, bongos, tambourine, claves), an 8-bar **Xylophone** and six **Silly Synth** pads (boing, laser, bubble, twang, chime, drip) — with synthesised drums, ripples, wobbling cymbals and room for both hands.
 - **New in v3.0.1 — voice prompt fix:** spoken instructions were cutting off mid-sentence (for example Puzzle Pals only said "Drag each…"). The recording trimmer was stopping at the first short pause in a sentence; it now trims only leading and trailing silence, and all 224 bundled voice clips were regenerated from a cleaned script. Puzzle Pals now says the whole "Drag each piece to its matching spot!", Busy Board reads its full welcome, and every clip was checked end-to-end. Nothing else changed.
 - **New in v3.0.0 — Playroom:** a seventh world with two calming, open-ended toys in the spirit of Montessori busy boards and marble runs, built for several fingers at once: **Busy Board** (eight tactile doodads with gentle sounds and animations) and **Marble Run** (drag-and-rotate wooden ramps, a bowl and a peg, press the jar for marbles, and watch real gravity-and-bounce play with soft chimes). Adds a gentle on-the-fly tone synthesiser for pitched chimes, gear ticks, marble bells and boings, and two new voice clips. Everything from earlier versions — the hands-on games, Sparkle Studio, optional Grown-ups locks — is unchanged.
 - **New in v2.0.0 - hands-on play:** every round of all 21 games now uses real finger actions instead of tapping answers. Drag objects onto glowing targets, scrub mud into foam with the soap, spray-rinse and towel-dry, roll dough and drag it through the oven, pour by holding the milk over the bowl, stir in circles, zip pyjamas, pull up the blanket, slide the lamp dimmer, drag tiles together to merge or match. Ghost-finger hints appear if a child pauses, wrong drops bounce back gently, and there are still no timers or "lose" screens. 55 voice prompts were added or re-recorded to match the new actions.
