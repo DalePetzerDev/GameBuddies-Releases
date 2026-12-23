@@ -1,6 +1,6 @@
 # Game Buddies — Releases
 
-Installable APKs for **Game Buddies**, a free offline play suite for children aged **2-8**: 21 little games across six worlds, with no ads, no paywall and no in-app purchases.
+Installable APKs for **Game Buddies**, a free offline play suite for children aged **2-8**: 23 playable activities across seven worlds — 21 hands-on guided games plus a **Playroom** of open-ended multi-touch toys — with no ads, no paywall and no in-app purchases.
 
 > **This repository contains release binaries and install notes only. No source code lives here.** The source is maintained in a private repository.
 
@@ -10,15 +10,15 @@ Installable APKs for **Game Buddies**, a free offline play suite for children ag
 - **All releases:** [github.com/DalePetzerDev/GameBuddies-Releases/releases](https://github.com/DalePetzerDev/GameBuddies-Releases/releases)
 - **Privacy policy:** [PRIVACY.md](PRIVACY.md)
 
-## Current build — v2.0.0
+## Current build — v3.0.0
 
 | | |
 | --- | --- |
-| File | `GameBuddies-2.0.0.apk` |
-| Size | 3.55 MB (3,718,573 bytes) |
-| SHA-256 | `DBB663445BC176A0CF936FE311ACB4F13BEB20F5F2899C288F4AFF20D914CEAF` |
+| File | `GameBuddies-3.0.0.apk` |
+| Size | 3.58 MB (3,750,890 bytes) |
+| SHA-256 | `A323BE8F8F459B9EF4283020FE1844D713D6E890BFE7DBE5A95B7CEF782CB9D8` |
 | Package | `com.dale.gamebuddies` |
-| Version | 2.0.0 (versionCode 5) |
+| Version | 3.0.0 (versionCode 6) |
 | Android | 6.0+ (minSdk 23, targetSdk 36) |
 | Build type | Release-signed, R8-optimized, no native libraries |
 | Signing certificate SHA-256 | `a6a6014f07b4fe61e7691cdcbf5cd6ec68e28442d918d8cf49369f7596291842` |
@@ -28,20 +28,20 @@ Installable APKs for **Game Buddies**, a free offline play suite for children ag
 **On a phone or tablet**
 
 1. Open the [latest release page](https://github.com/DalePetzerDev/GameBuddies-Releases/releases/latest) on your Android device.
-2. Download `GameBuddies-2.0.0.apk` (or the latest version offered).
+2. Download `GameBuddies-3.0.0.apk` (or the latest version offered).
 3. Allow installation from that source when Android asks, then open **Game Buddies**.
 4. Tap **Grown-ups: set up**, pass the parental gate, add a child and choose a play level. You can allow update notifications during setup.
 
 **With adb**
 
 ```powershell
-adb install -r GameBuddies-2.0.0.apk
+adb install -r GameBuddies-3.0.0.apk
 ```
 
 Verify the download:
 
 ```powershell
-Get-FileHash .\GameBuddies-2.0.0.apk -Algorithm SHA256
+Get-FileHash .\GameBuddies-3.0.0.apk -Algorithm SHA256
 ```
 
 The hash should match the SHA-256 above.
@@ -51,16 +51,18 @@ The hash should match the SHA-256 above.
 ## What's inside
 
 - **Three play levels in one app:** Tots 2-3 (big targets, simple drag-and-tap gestures, no reading), Preschool 4-5 (counting to 10, multi-step hands-on tasks) and Big Kids 6-8 (reading, play money, planning, riddles). Switch levels with one tap on the home screen; a grown-up can lock the pill.
-- **21 playable activities** (Tots see 14, Preschool 21, Big Kids 18):
+- **23 playable activities** (Tots see 16, Preschool 23, Big Kids 20):
   - **Sparkle Studio:** **Unicorn Dress-Up** — the flagship **Sparkle Studio** hub with seven interactive rooms: Friends, Hair Spa (9 hairstyles, 9 colours), Makeup (drag face paints and colours onto your friend), **Nail Art** (slide a finger across five nails with 8 colours and 4 finishes), Closet (drag outfits, hats and extras onto your friend, plus colours and fabric patterns), Boutique with pretend Sun Coins, and Stage (poses, curtains and runway, Lookbook). A five-step Look Quest pays bonus Sun Coins and earns Style Star levels; 12 outfits, 8 hats, 8 extras, 6 scenes, 6 unicorns and 12 style friends in total. **Sparkle Merge** — drag a sparkle onto its match on a 4×4 board (Star → Ring → Crown → Gem → Unicorn) with gentle idle hints, no timers and 2–4 unicorns to make depending on play level. **Unicorn Care** — a proper hands-on bath: grab the soap and scrub the mud into foam, spray the bubbles away with the bottle, rub dry with the towel; brush the mane and decorate it with flowers; drag snacks to the unicorn's mouth.
   - **Number Nook:** **Snack Cafe** (drag ingredients into the bowl, hold the milk over it to pour, stir in circles, drag the bowl to the customer), **Counting Critters** (drag each critter into the basket, then drag the right number tile), **Shape Bakery** (roll the dough flat, drag the matching cutter onto it, slide the oven door open, bake, drag the cookie to the plate), **Pattern Parade** (drag the next shape onto the parade float), **Market Day** (drag the item on your list into the trolley, drag coins into the till and the bank card onto the reader).
   - **Letter Lagoon:** **Sound Safari** (drag the matching animal, picture or rhyme card to the target), **Trace & Race** (finger tracing from star to flag), **Story Builder** (drag character, place and event cards into Who? / Where? / What happens? frames).
   - **Curious Lab:** **Sink or Float** (drag objects into the water tank, with an optional Float/Sink prediction pad for older children), **Bridge Builder** (drag planks and blocks onto the bridge, then drag the bunny across), **Color Mix Lab** (drag paint tubes into the jar, stir in circles, drag the jar onto the picture).
   - **Cozy Corner:** **Pet Clinic** (drag the right tool to the pet: brush its fur, hold the stethoscope on its chest, rub a bandage around the paw, drop a snack at its mouth, hold the heart for a cuddle), **Feelings Friends** (drag the matching face to your friend, then drag a comfort gift), **Brush & Bedtime** (drag the right tool to your friend, rub the face or teeth, slide the pyjama zip up, turn the story page, pull the blanket up, slide the lamp down).
   - **Make & Move:** Color Splash (finger painting by dragging), Beat Makers (slide the mallet across pads or tap), Puzzle Pals (drag each piece to its spot), Memory Garden (drag one card onto another to find the pairs).
+  - **Playroom (new in v3.0.0):** open-ended, no-rules digital toys with **up to six fingers at once**. **Busy Board** — a light switch and glowing bulb, a boop button that pops out surprise stickers, a 5×4 pop-it that flips itself over when every bubble is popped, a six-note rainbow xylophone, meshing gears that spin down with a clockwork tick, a plasma orb whose lightning follows your fingers, peek-a-boo curtains hiding a panda, and a springy doorstop that goes *boing*. **Marble Run** — press the jar for glass marbles, drag ramps, a bowl and a bumper peg out of the tray, move them around and twist their round handles to rotate them, then watch marbles roll, bounce and chime into the tray. No scores, no timers, no wrong way to play.
 - **Grown-ups area with optional locks:** behind a hold-and-answer parental lock that is **on by default** and can be switched off in **Grown-ups → Locks** (the home button's padlock shows whether it is locked). Also up to four child profiles, a per-child optional **play-level pill lock** (off by default; when on, the home-screen age pill shows a padlock badge and tapping it asks for a grown-up), optional daily time limit (off by default), voice/music/SFX volume, reduce-motion, plain-language progress, "Try this offline" ideas, privacy text, delete-all-data, and app updates.
 - **Offline play:** every game, sticker, song, sound effect and core voice prompt is bundled. No internet is needed to play, and there are no ads, analytics, accounts or purchases.
-- **New in v2.0.0 — hands-on play:** every round of all 21 games now uses real finger actions instead of tapping answers. Drag objects onto glowing targets, scrub mud into foam with the soap, spray-rinse and towel-dry, roll dough and drag it through the oven, pour by holding the milk over the bowl, stir in circles, zip pyjamas, pull up the blanket, slide the lamp dimmer, drag tiles together to merge or match. Ghost-finger hints appear if a child pauses, wrong drops bounce back gently, and there are still no timers or "lose" screens. 55 voice prompts were added or re-recorded to match the new actions.
+- **New in v3.0.0 — Playroom:** a seventh world with two calming, open-ended toys in the spirit of Montessori busy boards and marble runs, built for several fingers at once: **Busy Board** (eight tactile doodads with gentle sounds and animations) and **Marble Run** (drag-and-rotate wooden ramps, a bowl and a peg, press the jar for marbles, and watch real gravity-and-bounce play with soft chimes). Adds a gentle on-the-fly tone synthesiser for pitched chimes, gear ticks, marble bells and boings, and two new voice clips. Everything from earlier versions — the hands-on games, Sparkle Studio, optional Grown-ups locks — is unchanged.
+- **New in v2.0.0 - hands-on play:** every round of all 21 games now uses real finger actions instead of tapping answers. Drag objects onto glowing targets, scrub mud into foam with the soap, spray-rinse and towel-dry, roll dough and drag it through the oven, pour by holding the milk over the bowl, stir in circles, zip pyjamas, pull up the blanket, slide the lamp dimmer, drag tiles together to merge or match. Ghost-finger hints appear if a child pauses, wrong drops bounce back gently, and there are still no timers or "lose" screens. 55 voice prompts were added or re-recorded to match the new actions.
 - **New in v1.2.0:** a **Locks** card in Grown-ups, directly under Players & play levels. The **Grown-ups lock** (hold 3 seconds + answer a simple sum) is now optional — on by default, switchable off for a parent's own device, with the home-screen padlock drawn open while it is off. The **play-level pill lock** is now easier to find: one clearly labelled switch per child with a plain-language status line, a Locked/Unlocked status on each player card, and a small padlock badge on the home-screen age pill when locked. Also fixed Grown-ups layout glitches so player names, sound labels and progress rows show properly, and the About card now says 21 little games.
 - **New in v1.1.0:** Sparkle Studio (room hub, Look Quest + Style Star, Hair Spa, Makeup, Nail Art, Closet patterns, expanded catalogue), the new Sparkle Merge game, round-progress pips or a "Free play" label in every game's top bar, and softer dimmed overlays on the "You did it!" card, play-level chooser and rest screen. Existing profiles, coins, items and saved looks are kept on update.
 - **Inclusive by design:** girls and boys (and grown-up friends) can wear every outfit; skin tones, hair textures, a hijab, glasses, a hearing aid and a wheelchair are free, always-visible options, never shop items or random rewards.
