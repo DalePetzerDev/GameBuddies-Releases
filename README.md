@@ -10,15 +10,15 @@ Installable APKs for **Game Buddies**, a free offline play suite for children ag
 - **All releases:** [github.com/DalePetzerDev/GameBuddies-Releases/releases](https://github.com/DalePetzerDev/GameBuddies-Releases/releases)
 - **Privacy policy:** [PRIVACY.md](PRIVACY.md)
 
-## Current build — v3.0.0
+## Current build — v3.0.1
 
 | | |
 | --- | --- |
-| File | `GameBuddies-3.0.0.apk` |
-| Size | 3.58 MB (3,750,890 bytes) |
-| SHA-256 | `A323BE8F8F459B9EF4283020FE1844D713D6E890BFE7DBE5A95B7CEF782CB9D8` |
+| File | `GameBuddies-3.0.1.apk` |
+| Size | 4.11 MB (4,311,435 bytes) |
+| SHA-256 | `CB00A35C92A5378189F088B36321CECF57A3689347A0DCDCBB7FCA56A13BF32F` |
 | Package | `com.dale.gamebuddies` |
-| Version | 3.0.0 (versionCode 6) |
+| Version | 3.0.1 (versionCode 7) |
 | Android | 6.0+ (minSdk 23, targetSdk 36) |
 | Build type | Release-signed, R8-optimized, no native libraries |
 | Signing certificate SHA-256 | `a6a6014f07b4fe61e7691cdcbf5cd6ec68e28442d918d8cf49369f7596291842` |
@@ -28,20 +28,20 @@ Installable APKs for **Game Buddies**, a free offline play suite for children ag
 **On a phone or tablet**
 
 1. Open the [latest release page](https://github.com/DalePetzerDev/GameBuddies-Releases/releases/latest) on your Android device.
-2. Download `GameBuddies-3.0.0.apk` (or the latest version offered).
+2. Download `GameBuddies-3.0.1.apk` (or the latest version offered).
 3. Allow installation from that source when Android asks, then open **Game Buddies**.
 4. Tap **Grown-ups: set up**, pass the parental gate, add a child and choose a play level. You can allow update notifications during setup.
 
 **With adb**
 
 ```powershell
-adb install -r GameBuddies-3.0.0.apk
+adb install -r GameBuddies-3.0.1.apk
 ```
 
 Verify the download:
 
 ```powershell
-Get-FileHash .\GameBuddies-3.0.0.apk -Algorithm SHA256
+Get-FileHash .\GameBuddies-3.0.1.apk -Algorithm SHA256
 ```
 
 The hash should match the SHA-256 above.
@@ -61,6 +61,7 @@ The hash should match the SHA-256 above.
   - **Playroom (new in v3.0.0):** open-ended, no-rules digital toys with **up to six fingers at once**. **Busy Board** — a light switch and glowing bulb, a boop button that pops out surprise stickers, a 5×4 pop-it that flips itself over when every bubble is popped, a six-note rainbow xylophone, meshing gears that spin down with a clockwork tick, a plasma orb whose lightning follows your fingers, peek-a-boo curtains hiding a panda, and a springy doorstop that goes *boing*. **Marble Run** — press the jar for glass marbles, drag ramps, a bowl and a bumper peg out of the tray, move them around and twist their round handles to rotate them, then watch marbles roll, bounce and chime into the tray. No scores, no timers, no wrong way to play.
 - **Grown-ups area with optional locks:** behind a hold-and-answer parental lock that is **on by default** and can be switched off in **Grown-ups → Locks** (the home button's padlock shows whether it is locked). Also up to four child profiles, a per-child optional **play-level pill lock** (off by default; when on, the home-screen age pill shows a padlock badge and tapping it asks for a grown-up), optional daily time limit (off by default), voice/music/SFX volume, reduce-motion, plain-language progress, "Try this offline" ideas, privacy text, delete-all-data, and app updates.
 - **Offline play:** every game, sticker, song, sound effect and core voice prompt is bundled. No internet is needed to play, and there are no ads, analytics, accounts or purchases.
+- **New in v3.0.1 — voice prompt fix:** spoken instructions were cutting off mid-sentence (for example Puzzle Pals only said "Drag each…"). The recording trimmer was stopping at the first short pause in a sentence; it now trims only leading and trailing silence, and all 224 bundled voice clips were regenerated from a cleaned script. Puzzle Pals now says the whole "Drag each piece to its matching spot!", Busy Board reads its full welcome, and every clip was checked end-to-end. Nothing else changed.
 - **New in v3.0.0 — Playroom:** a seventh world with two calming, open-ended toys in the spirit of Montessori busy boards and marble runs, built for several fingers at once: **Busy Board** (eight tactile doodads with gentle sounds and animations) and **Marble Run** (drag-and-rotate wooden ramps, a bowl and a peg, press the jar for marbles, and watch real gravity-and-bounce play with soft chimes). Adds a gentle on-the-fly tone synthesiser for pitched chimes, gear ticks, marble bells and boings, and two new voice clips. Everything from earlier versions — the hands-on games, Sparkle Studio, optional Grown-ups locks — is unchanged.
 - **New in v2.0.0 - hands-on play:** every round of all 21 games now uses real finger actions instead of tapping answers. Drag objects onto glowing targets, scrub mud into foam with the soap, spray-rinse and towel-dry, roll dough and drag it through the oven, pour by holding the milk over the bowl, stir in circles, zip pyjamas, pull up the blanket, slide the lamp dimmer, drag tiles together to merge or match. Ghost-finger hints appear if a child pauses, wrong drops bounce back gently, and there are still no timers or "lose" screens. 55 voice prompts were added or re-recorded to match the new actions.
 - **New in v1.2.0:** a **Locks** card in Grown-ups, directly under Players & play levels. The **Grown-ups lock** (hold 3 seconds + answer a simple sum) is now optional — on by default, switchable off for a parent's own device, with the home-screen padlock drawn open while it is off. The **play-level pill lock** is now easier to find: one clearly labelled switch per child with a plain-language status line, a Locked/Unlocked status on each player card, and a small padlock badge on the home-screen age pill when locked. Also fixed Grown-ups layout glitches so player names, sound labels and progress rows show properly, and the About card now says 21 little games.
