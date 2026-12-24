@@ -10,15 +10,15 @@ Installable APKs for **Game Buddies**, a free offline play suite for children ag
 - **All releases:** [github.com/DalePetzerDev/GameBuddies-Releases/releases](https://github.com/DalePetzerDev/GameBuddies-Releases/releases)
 - **Privacy policy:** [PRIVACY.md](PRIVACY.md)
 
-## Current build — v3.2.1
+## Current build — v3.3.0
 
 | | |
 | --- | --- |
-| File | `GameBuddies-3.2.1.apk` |
-| Size | 4.28 MB (4,484,658 bytes) |
-| SHA-256 | `B7E8BF3C15C9524B7EC9C9ED36E4AEF33B968816DF7950C29EE92AD01C96617D` |
+| File | `GameBuddies-3.3.0.apk` |
+| Size | 4.61 MB (4,833,073 bytes) |
+| SHA-256 | `DAF48A3F9F34DF6017CD4947BDC24C05482F1AD9DAA9B779FE74D7B2A2D8DB03` |
 | Package | `com.dale.gamebuddies` |
-| Version | 3.2.1 (versionCode 10) |
+| Version | 3.3.0 (versionCode 11) |
 | Android | 6.0+ (minSdk 23, targetSdk 36) |
 | Build type | Release-signed, R8-optimized, no native libraries |
 | Signing certificate SHA-256 | `a6a6014f07b4fe61e7691cdcbf5cd6ec68e28442d918d8cf49369f7596291842` |
@@ -28,20 +28,20 @@ Installable APKs for **Game Buddies**, a free offline play suite for children ag
 **On a phone or tablet**
 
 1. Open the [latest release page](https://github.com/DalePetzerDev/GameBuddies-Releases/releases/latest) on your Android device.
-2. Download `GameBuddies-3.2.1.apk` (or the latest version offered).
+2. Download `GameBuddies-3.3.0.apk` (or the latest version offered).
 3. Allow installation from that source when Android asks, then open **Game Buddies**.
 4. Tap **Grown-ups: set up**, pass the parental gate, add a child and choose a play level. You can allow update notifications during setup.
 
 **With adb**
 
 ```powershell
-adb install -r GameBuddies-3.2.1.apk
+adb install -r GameBuddies-3.3.0.apk
 ```
 
 Verify the download:
 
 ```powershell
-Get-FileHash .\GameBuddies-3.2.1.apk -Algorithm SHA256
+Get-FileHash .\GameBuddies-3.3.0.apk -Algorithm SHA256
 ```
 
 The hash should match the SHA-256 above.
@@ -52,15 +52,16 @@ The hash should match the SHA-256 above.
 
 - **Three play levels in one app:** Tots 2-3 (big targets, simple drag-and-tap gestures, no reading), Preschool 4-5 (counting to 10, multi-step hands-on tasks) and Big Kids 6-8 (reading, play money, planning, riddles). Switch levels with one tap on the home screen; a grown-up can lock the pill.
 - **23 playable activities** (Tots see 16, Preschool 23, Big Kids 20):
-  - **Sparkle Studio:** **Unicorn Dress-Up** — the flagship **Sparkle Studio** hub with seven interactive rooms: Friends, Hair Spa (9 hairstyles, 9 colours), Makeup (drag face paints and colours onto your friend), **Nail Art** (slide a finger across five nails with 8 colours and 4 finishes), Closet (drag outfits, hats and extras onto your friend, plus colours and fabric patterns), Boutique with pretend Sun Coins, and Stage (poses, curtains and runway, Lookbook). A five-step Look Quest pays bonus Sun Coins and earns Style Star levels; 12 outfits, 8 hats, 8 extras, 6 scenes, 6 unicorns and 12 style friends in total. **Sparkle Merge** — drag a sparkle onto its match on a 4×4 board (Star → Ring → Crown → Gem → Unicorn) with gentle idle hints, no timers and 2–4 unicorns to make depending on play level. **Unicorn Care** — a proper hands-on bath: grab the soap and scrub the mud into foam, spray the bubbles away with the bottle, rub dry with the towel; brush the mane and decorate it with flowers; drag snacks to the unicorn's mouth.
-  - **Number Nook:** **Snack Cafe** (drag ingredients into the bowl, hold the milk over it to pour, stir in circles, drag the bowl to the customer), **Counting Critters** (drag each critter into the basket, then drag the right number tile), **Shape Bakery** (roll the dough flat, drag the matching cutter onto it, slide the oven door open, bake, drag the cookie to the plate), **Pattern Parade** (drag the next shape onto the parade float), **Market Day** (drag the item on your list into the trolley, drag coins into the till and the bank card onto the reader).
-  - **Letter Lagoon:** **Sound Safari** (drag the matching animal, picture or rhyme card to the target — the animal rounds say what to do first, then play the real animal call; tap the sound box to hear the call again), **Trace & Race** (finger tracing from star to flag), **Story Builder** (drag character, place and event cards into Who? / Where? / What happens? frames).
+  - **Sparkle Studio:** **Unicorn Dress-Up** — the flagship **Sparkle Studio** hub with seven interactive rooms: Friends, Hair Spa (9 hairstyles, 9 colours), Makeup (drag face paints and colours onto your friend), **Nail Art** (slide a finger across five nails with 8 colours and 4 finishes), Closet (drag outfits, hats and extras onto your friend, plus colours and fabric patterns), Boutique with pretend Sun Coins, and Stage (poses, curtains and runway, Lookbook). A five-step Look Quest pays bonus Sun Coins and earns Style Star levels. The v3.3 wardrobe has 16 outfits (new Ballet Tutu, Doctor Coat, Chef Apron, Winter Coat), 12 hats (new Tiara, Cat Ears, Beanie, Cowboy Hat), 12 extras (new Puppy, Handbag, Kite, Bunny), 9 scenes (new Candy Land, Snowy Mountain, Under the Sea), 8 unicorns (new Starlight, Luna), 12 face paints (new Tiger, Mermaid, Sunshine, Whiskers), a new 8-colour Eye Colour row, 15 hairstyles (new Ponytail, Space Buns, Afro, Pixie, Side Braid, Half-up), 12 hair colours (new Lavender, Rose Gold, Emerald), 10 nail colours, 6 nail patterns and 16 style friends (new Nia, Leo, Yuki, Amara). **Sparkle Merge** — drag a sparkle onto its match on a 4×4 board (Star → Ring → Crown → Gem → Unicorn) with gentle idle hints, no timers and 2–4 unicorns to make depending on play level. **Unicorn Care** — a proper hands-on bath: grab the soap and scrub the mud into foam, spray the bubbles away with the bottle, rub dry with the towel; brush the mane and decorate it with flowers; drag snacks to the unicorn's mouth.
+  - **Number Nook:** **Snack Cafe** (drag ingredients into the bowl, hold the milk over it to pour, stir in circles, drag the bowl to the customer), **Counting Critters** (drag each critter into the basket, then drag the right number tile), **Shape Bakery** (roll the dough flat, drag the matching cutter onto it, slide the oven door open, bake, drag the cookie to the plate), **Pattern Parade** (drag the next shape into the first empty spot, then the second - every pattern has two missing shapes), **Market Day** (drag the item on your list into the trolley, drag coins into the till and the bank card onto the reader).
+  - **Letter Lagoon:** **Sound Safari** (drag the matching animal, picture or rhyme card to the target; 20 real recorded animals - cow, pig, duck, dog, cat, sheep, lion, horse, chick, bird, frog, goat, owl, wolf, rooster, turkey, monkey, donkey, goose and elephant - shuffled into a fresh order with fresh choices every session; the animal rounds say what to do first, then play the real animal call; tap the sound box to hear the call again), **Trace & Race** (finger tracing from star to flag), **Story Builder** (drag character, place and event cards into Who? / Where? / What happens? frames).
   - **Curious Lab:** **Sink or Float** (drag objects into the water tank, with an optional Float/Sink prediction pad for older children), **Bridge Builder** (drag planks and blocks onto the bridge, then drag the bunny across), **Color Mix Lab** (drag paint tubes into the jar, stir in circles, drag the jar onto the picture).
-  - **Cozy Corner:** **Pet Clinic** (drag the right tool to the pet: brush its fur, hold the stethoscope on its chest, rub a bandage around the paw, drop a snack at its mouth, hold the heart for a cuddle), **Feelings Friends** (drag the matching face to your friend, then drag a comfort gift), **Brush & Bedtime** (drag the right tool to your friend, rub the face or teeth, slide the pyjama zip up, turn the story page, pull the blanket up, slide the lamp down).
+  - **Cozy Corner:** **Pet Clinic** (drag the right tool to the pet: brush its fur, hold the stethoscope on its chest, rub a bandage around the paw, drop a snack at its mouth, hold the heart for a cuddle), **Feelings Friends** (drag the matching face to your friend, then drag a comfort gift), **Brush & Bedtime** (drag the soap or toothbrush to your friend, then keep moving the tool in circles on the face or teeth while a big progress bar fills - stop and it slips back; turn 2-3 story pages, slide the pyjama zip up, pull the blanket up and slide the lamp down, with the progress bar on every step).
   - **Make & Move:** Color Splash (finger painting by dragging), **Beat Makers** (a multi-touch music room: switch between a full **drum kit**, hand drums, a rainbow xylophone and six silly synth pads — play with both hands, up to six fingers), Puzzle Pals (drag each piece to its spot), Memory Garden (drag one card onto another to find the pairs).
   - **Playroom (new in v3.0.0):** open-ended, no-rules digital toys with **up to six fingers at once**. **Busy Board** — a light switch and glowing bulb, a boop button that pops out surprise stickers, a 5×4 pop-it that flips itself over when every bubble is popped, a six-note rainbow xylophone, meshing gears that spin down with a clockwork tick, a plasma orb whose lightning follows your fingers, peek-a-boo curtains hiding a panda, and a springy doorstop that goes *boing*. **Marble Run** — press the jar for glass marbles, drag ramps, a bowl and a bumper peg out of the tray, move them around and twist their round handles to rotate them, then watch marbles roll, bounce and chime into the tray. No scores, no timers, no wrong way to play.
 - **Grown-ups area with optional locks:** behind a hold-and-answer parental lock that is **on by default** and can be switched off in **Grown-ups → Locks** (the home button's padlock shows whether it is locked). Also up to four child profiles, a per-child optional **play-level pill lock** (off by default; when on, the home-screen age pill shows a padlock badge and tapping it asks for a grown-up), optional daily time limit (off by default), voice/music/SFX volume, reduce-motion, plain-language progress, "Try this offline" ideas, privacy text, delete-all-data, and app updates.
 - **Offline play:** every game, sticker, song, sound effect and core voice prompt is bundled. No internet is needed to play, and there are no ads, analytics, accounts or purchases.
+- **New in v3.3.0 - bigger Sound Safari, fuller Sparkle Studio, real scrubbing:** **Sound Safari** now has **20 real recorded animals** (adding bird, frog, goat, owl, wolf, rooster, turkey, monkey, donkey, goose and elephant) shuffled into a different order every session, with more rounds (Tots 5, Preschool 6, Big Kids 7). **Unicorn Dress-Up / Sparkle Studio** has a much bigger wardrobe: 15 hairstyles, 12 hair colours, 12 face paints, a new eye-colour picker, 16 outfits, 12 hats, 12 extras, 9 scenes, 8 unicorns, 10 nail colours, 6 nail patterns and 16 friends. **Brush & Bedtime** now keeps the toothbrush or soap in your child's hand - they rub it in circles on the face or teeth while a big progress bar fills (and slips back if they stop), and story time has 2-3 pages. **Pattern Parade** asks for two missing shapes per pattern, and the other games reshuffle their content every play-through.
 - **New in v3.2.1 — Busy Board logo + Sound Safari speaks first:** **Busy Board** has its own logo now — a little control panel of knobs and switches — instead of borrowing the Beat Makers drum. In **Sound Safari**, the animal-sound rounds now tell the child what to do first ("Drag the animal to the sound box!") and play the real animal call the moment the instruction finishes; the speaker button repeats in the same order, and tapping the sound box still replays just the call.
 - **New in v3.2.0 — real animal recordings + background music steps aside:** Sound Safari's ten animal calls are now **real recordings of real animals** (cow moo, pig grunt, mallard quacks, dog barks, Siamese cat meow, sheep bleats, lion roar, horse whinny, hen clucks and bird chirps), taken from Wikimedia Commons recordings, cut to the clean call, faded and loudness-normalised to a consistent comfortable volume. The spoken confirmations are unchanged. And the background music now **auto-mutes completely** while a child plays anything that makes its own sound or music — **Beat Makers, Sound Safari, Busy Board and Marble Run** — coming back automatically on the home and world screens. Full recording credits and licences are in the Credits section below and in the app's Grown-ups → About card.
 - **New in v3.1.0 — Beat Makers music room + first wordless animal calls (calls replaced by real recordings in v3.2.0):** Sound Safari's animals stopped saying words; the computer-synthesised calls introduced here have been replaced by real recordings in v3.2.0. Beat Makers is a free-play, multi-touch music room with four selectable instruments: a full **Drum Kit** (crash, hi-hat, ride, snare, two rack toms, floor tom and kick drum), **Hand Drums** (djembe, conga, bongos, tambourine, claves), an 8-bar **Xylophone** and six **Silly Synth** pads (boing, laser, bubble, twang, chime, drip) — with synthesised drums, ripples, wobbling cymbals and room for both hands.
@@ -112,7 +113,21 @@ Sticker artwork by [OpenMoji](https://openmoji.org) (CC BY-SA 4.0). Voice prompt
 - **Chick** (`cluck`) — "Hen cluck.ogg" by Edo.pt2, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), [source](https://commons.wikimedia.org/wiki/File:Hen_cluck.ogg)
 - **Bird** (`tweet`) — "Bird chirp 2 (Gravity Sound).mp3" by Gravity Sound, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [source](https://commons.wikimedia.org/wiki/File:Bird_chirp_2_(Gravity_Sound).mp3)
 
-Changes: each recording was cut to the call, faded at the edges and loudness-normalised; the pig grunt is played twice for an "oink oink" and the sheep clip joins two bleats into a "baa baa". The CC BY-SA excerpts remain under their share-alike licences. No endorsement by the original recordists is implied. The same list is bundled inside the app as `assets/credits/ANIMAL_SOUNDS.txt`.
+Changes: each recording was cut to the call, faded at the edges and loudness-normalised; the pig grunt is played twice for an "oink oink", the sheep clip joins two bleats into a "baa baa", the goat bleat and turkey gobble are each played twice, the owl clip joins two hoots into a "hoo hoo", the monkey clip joins two calls and the donkey clip is one full bray. The CC BY-SA excerpts remain under their share-alike licences. No endorsement by the original recordists is implied. The same list is bundled inside the app as `assets/credits/ANIMAL_SOUNDS.txt`.
+
+**Added in v3.3.0** (all real Wikimedia Commons recordings, trimmed, faded and loudness-normalised):
+
+- **Frog** (`ribbit`) - "Rana temporaria croaking at Muhalnitsa, Botevgrad, Bulgaria.ogg" by Dimitǎr Boevski, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [source](https://commons.wikimedia.org/wiki/File:Rana_temporaria_croaking_at_Muhalnitsa,_Botevgrad,_Bulgaria.ogg)
+- **Goat** (`maa`) - "Herd of goats bleating.ogg" by stephan, [public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://commons.wikimedia.org/wiki/File:Herd_of_goats_bleating.ogg)
+- **Owl** (`hoot`) - "Tawny Owl (Strix aluco).ogg" by Chris Taklis, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [source](https://commons.wikimedia.org/wiki/File:Tawny_Owl_(Strix_aluco).ogg)
+- **Wolf** (`howl`) - "Wolf howls.ogg", [public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://commons.wikimedia.org/wiki/File:Wolf_howls.ogg)
+- **Rooster** (`crow`) - "Rooster crowing.ogg" by Filo gèn', [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [source](https://commons.wikimedia.org/wiki/File:Rooster_crowing.ogg)
+- **Turkey** (`gobble`) - "Gobbler.ogg" by bod, [public domain](https://creativecommons.org/publicdomain/mark/1.0/), [source](https://commons.wikimedia.org/wiki/File:Gobbler.ogg)
+- **Monkey** (`oohooh`) - "Sound-of-stump-tailed-macaque-(macaca-arctoides).ogg" by Rushenb, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [source](https://commons.wikimedia.org/wiki/File:Sound-of-stump-tailed-macaque-(macaca-arctoides).ogg)
+- **Donkey** (`heehaw`) - "157763 felix-blume a-donkey-is-braying-in-his-enclosure-in-south-of-france.wav" by felix-blume, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), [source](https://commons.wikimedia.org/wiki/File:157763_felix-blume_a-donkey-is-braying-in-his-enclosure-in-south-of-france.wav)
+- **Goose** (`honk`) - "Oca Vulgar.ogg" by Vulcano, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), [source](https://commons.wikimedia.org/wiki/File:Oca_Vulgar.ogg)
+- **Elephant** (`trumpet`) - "Elephant voice - trumpeting.ogg" by தகவலுழவன், [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), [source](https://commons.wikimedia.org/wiki/File:Elephant_voice_-_trumpeting.ogg)
+
 
 No third-party advertising, analytics or tracking libraries are included.
 
